@@ -13,3 +13,4 @@
 &rb=&uuid=$third-party
 &subaffid=%$subdocument,third-party
 -ad-manager/$~stylesheet
+||*atob.*javascript
