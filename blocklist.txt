@@ -1,7 +1,6 @@
 [Adblock Plus 2.0]
 ! Version: 202604201220
 ! Title: BlockListTest
-| 
 ! Please report any unblocked adverts or problems
 ! or via e-mail (test@protonmail.com).
 ! 
